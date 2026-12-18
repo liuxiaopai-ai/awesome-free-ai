@@ -1,0 +1,30 @@
+id: blockrun
+name: BlockRun
+category: llm-api
+url: https://blockrun.ai/
+summary: Free-tier chat models with per-IP limits and no wallet or payment required.
+summary_i18n:
+  id: Model chat gratis dengan batas per IP, tanpa wallet atau pembayaran.
+free_type: permanent
+limits: 10 requests/minute and 100/hour per IP on free chat models
+access:
+- api
+requires:
+  account: true
+  credit_card: false
+  phone: null
+affiliation: none
+tos: ok
+notes: OpenAI-style /v1 endpoints; free models are those listed with billing_mode 'free'. No wallet needed for them.
+watch:
+  url: https://blockrun.ai/docs/api-reference/rate-limits
+  contains:
+  - 10 requests per minute
+status: active
+status_since: '2026-12-18'
+last_verified: '2026-12-18'
+added: '2026-12-18'
+evidence:
+- url: https://blockrun.ai/docs/api-reference/rate-limits
+  quote: 10 req / minute and 100 req / hour per IP
+  checked: '2026-12-18'

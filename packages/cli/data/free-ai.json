@@ -6,20 +6,20 @@
   "updated": "2026-12-18",
   "bot_checked_at": "2026-12-18T06:33:26.292Z",
   "counts": {
-    "total": 169,
-    "verified": 163,
+    "total": 209,
+    "verified": 203,
     "by_category": {
-      "llm-api": 41,
+      "llm-api": 63,
       "chat": 18,
       "coding": 21,
-      "image": 15,
+      "image": 17,
       "video": 13,
-      "audio": 11,
-      "embeddings-rag": 10,
+      "audio": 16,
+      "embeddings-rag": 12,
       "gpu-notebooks": 5,
       "credits": 6,
       "local": 10,
-      "agents": 7,
+      "agents": 16,
       "hosting": 6,
       "gateways": 6
     }
@@ -189,6 +189,50 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/100milionseek/"
     },
     {
+      "id": "ai-horde",
+      "name": "AI Horde",
+      "category": "llm-api",
+      "url": "https://aihorde.net/",
+      "summary": "Community-run, open-source text and image generation API that volunteers serve for free.",
+      "summary_i18n": {
+        "id": "API teks dan gambar open-source yang dijalankan sukarelawan secara gratis."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; queue priority depends on shared worker capacity",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Open source and community-run; native REST API, not OpenAI-style. Queue priority depends on worker availability.",
+      "watch": {
+        "url": "https://aihorde.net/",
+        "contains": [
+          "for free"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://aihorde.net/",
+          "quote": "Volunteers share their computers so anyone can make images and text here, for free.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai-horde/"
+    },
+    {
       "id": "ai21",
       "name": "AI21 Studio",
       "category": "llm-api",
@@ -234,6 +278,55 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:05.840Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ai21/"
+    },
+    {
+      "id": "aihubmix",
+      "name": "AIHubMix",
+      "category": "llm-api",
+      "url": "https://aihubmix.com/",
+      "summary": "41 free models; 10 trial calls, then daily quotas after a one-time $1 top-up.",
+      "summary_i18n": {
+        "id": "41 model gratis; 10 panggilan uji, lalu kuota harian setelah top-up $1 sekali."
+      },
+      "free_type": "trial",
+      "limits": "10 trial calls; after $1 top-up: 100 requests/day, 10/min, 1M tokens/day",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://aihubmix.com/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Trial calls never expire. The $1 top-up is paid; it unlocks daily quotas on free models, not a free tier by itself.",
+      "watch": {
+        "url": "https://aihubmix.com/models/free",
+        "contains": [
+          "10 trial calls"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://aihubmix.com/models/free",
+          "quote": "Every account starts with 10 trial calls, no credit card",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/aihubmix/"
     },
     {
       "id": "aion-labs",
@@ -621,6 +714,49 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/bazaarlink/"
     },
     {
+      "id": "blockrun",
+      "name": "BlockRun",
+      "category": "llm-api",
+      "url": "https://blockrun.ai/",
+      "summary": "Free-tier chat models with per-IP limits and no wallet or payment required.",
+      "summary_i18n": {
+        "id": "Model chat gratis dengan batas per IP, tanpa wallet atau pembayaran."
+      },
+      "free_type": "permanent",
+      "limits": "10 requests/minute and 100/hour per IP on free chat models",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "OpenAI-style /v1 endpoints; free models are those listed with billing_mode 'free'. No wallet needed for them.",
+      "watch": {
+        "url": "https://blockrun.ai/docs/api-reference/rate-limits",
+        "contains": [
+          "10 requests per minute"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://blockrun.ai/docs/api-reference/rate-limits",
+          "quote": "10 req / minute and 100 req / hour per IP",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/blockrun/"
+    },
+    {
       "id": "cerebras",
       "name": "Cerebras Inference",
       "category": "llm-api",
@@ -671,6 +807,98 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:06.662Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cerebras/"
+    },
+    {
+      "id": "cheapllm",
+      "name": "CheapLLM",
+      "category": "llm-api",
+      "url": "https://cheapllm.shop/",
+      "summary": "qwen4-35b-a3b is free with no hourly limit; DeepSeek models are credit-only.",
+      "summary_i18n": {
+        "id": "qwen4-35b-a3b gratis tanpa batas per jam; model DeepSeek hanya pakai kredit."
+      },
+      "free_type": "permanent",
+      "limits": "qwen4-35b-a3b free: no hourly limit, 4 concurrent, 1,048,576-token context",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://cheapllm.shop/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free requests are for your own use: no reselling, proxy or key pooling. Only the Qwen model is free.",
+      "watch": {
+        "url": "https://cheapllm.shop/docs",
+        "contains": [
+          "is free with no hourly limit and needs no credit"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://cheapllm.shop/docs",
+          "quote": "is free with no hourly limit and needs no credit",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cheapllm/"
+    },
+    {
+      "id": "clod",
+      "name": "CLōD",
+      "category": "llm-api",
+      "url": "https://clod.io/",
+      "summary": "Free text, image and video models with daily allowances and no card required.",
+      "summary_i18n": {
+        "id": "Model teks, gambar, dan video gratis dengan kuota harian tanpa kartu."
+      },
+      "free_type": "permanent",
+      "limits": "50 text req + 200K tokens/day; 3 video + 5 image/day; 8K in/2K out per request",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "OpenAI-compatible API. Free requests are never charged; at the limit you get an error, not a paid response. 5 premium images are lifetime.",
+      "watch": {
+        "url": "https://clod.io/pricing",
+        "contains": [
+          "50 requests and 200K tokens per day"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://clod.io/pricing",
+          "quote": "Free text models: 50 requests and 200K tokens per day",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/clod/"
     },
     {
       "id": "cloudflare-workers-ai",
@@ -781,6 +1009,98 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cohere/"
     },
     {
+      "id": "dahl-inference",
+      "name": "Dahl Inference",
+      "category": "llm-api",
+      "url": "https://inference.dahl.global/",
+      "summary": "First 100 million tokens are free, no card required; then usage is paid.",
+      "summary_i18n": {
+        "id": "100 juta token pertama gratis tanpa kartu; setelah itu berbayar."
+      },
+      "free_type": "trial",
+      "limits": "100M tokens one-time; no card",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://inference.dahl.global/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time token grant, not recurring. Pricing after the first 100M tokens is paid.",
+      "watch": {
+        "url": "https://inference.dahl.global/",
+        "contains": [
+          "First 100 million tokens free"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://inference.dahl.global/",
+          "quote": "First 100 million tokens free",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dahl-inference/"
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "category": "llm-api",
+      "url": "https://fireworks.ai/",
+      "summary": "New accounts get a one-time $1 starter credit; a payment method is needed after it runs out.",
+      "summary_i18n": {
+        "id": "Akun baru dapat kredit awal $1 sekali; butuh metode pembayaran setelah habis."
+      },
+      "free_type": "trial",
+      "limits": "$1 one-time starter credit",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time trial, not recurring. The account is suspended when the credit is gone unless a payment method is added.",
+      "watch": {
+        "url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+        "contains": [
+          "$1 starter credit"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
+          "quote": "$1 starter credit",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fireworks-ai/"
+    },
+    {
       "id": "free-ai",
       "name": "Free.ai",
       "category": "llm-api",
@@ -835,6 +1155,55 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:06.812Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/free-ai/"
+    },
+    {
+      "id": "freeinference",
+      "name": "FreeInference",
+      "category": "llm-api",
+      "url": "https://freeinference.org/",
+      "summary": "OpenAI- and Anthropic-compatible API free for research and education, no card required.",
+      "summary_i18n": {
+        "id": "API kompatibel OpenAI/Anthropic gratis untuk riset dan edukasi, tanpa kartu."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; generous quota for research and prototyping",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://freeinference.org/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Free for research and education. Commercial use is not confirmed; quota is not published.",
+      "watch": {
+        "url": "https://freeinference.org/",
+        "contains": [
+          "free for the research community"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://freeinference.org/",
+          "quote": "free for the research community",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/freeinference/"
     },
     {
       "id": "freepi",
@@ -1374,6 +1743,234 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/kiosapi/"
     },
     {
+      "id": "krafton-raon",
+      "name": "KRAFTON Raon",
+      "category": "llm-api",
+      "url": "https://raon.krafton.ai/en/",
+      "summary": "KRAFTON's Raon LLM API is free for a limited time; SDKs, docs and a playground are included.",
+      "summary_i18n": {
+        "id": "API LLM Raon dari KRAFTON gratis sementara; termasuk SDK, dokumentasi, dan playground."
+      },
+      "free_type": "trial",
+      "limits": "Not published; free for a limited time; per-user token/request limits may apply",
+      "access": [
+        "api",
+        "web"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Model weights are Apache-2.0, but API access is separate and time-limited. Commercial API terms not checked.",
+      "watch": {
+        "url": "https://raon.krafton.ai/en/",
+        "contains": [
+          "free for a limited time"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://raon.krafton.ai/en/",
+          "quote": "API access is currently free for a limited time.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/krafton-raon/"
+    },
+    {
+      "id": "llm-kiwi",
+      "name": "LLM.kiwi",
+      "category": "llm-api",
+      "url": "https://llm.kiwi/",
+      "summary": "Free plan with three API keys, hosted chat and baseline rate limits, no card required.",
+      "summary_i18n": {
+        "id": "Paket gratis: tiga API key, chat hosted, dan rate limit dasar tanpa kartu."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; 3 API keys and baseline rate limits on the free plan",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Exact request and token limits are not published. Pro plan is EUR 29.99/month.",
+      "watch": {
+        "url": "https://llm.kiwi/pricing",
+        "contains": [
+          "3 active API keys"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://llm.kiwi/pricing",
+          "quote": "3 active API keys.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llm-kiwi/"
+    },
+    {
+      "id": "llmtr",
+      "name": "LLMTR",
+      "category": "llm-api",
+      "url": "https://llmtr.com/",
+      "summary": "Turkish LLM gateway with a free model catalog; exact rate limits are not published.",
+      "summary_i18n": {
+        "id": "Gateway LLM Turki dengan katalog model gratis; batas tidak dipublikasikan."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free models listed in the catalog",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://llmtr.com/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Limits are not published. Treat as best-effort; do not rely on it for production.",
+      "watch": {
+        "url": "https://llmtr.com/",
+        "contains": [
+          "ücretsiz modeller mevcut"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://llmtr.com/",
+          "quote": "Katalogdaki ücretsiz modelleri kredi harcamadan deneyebilirsiniz.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/llmtr/"
+    },
+    {
+      "id": "merkium",
+      "name": "Merkium",
+      "category": "llm-api",
+      "url": "https://www.merkium.nl/",
+      "summary": "Charon and Neptune are free; no credit card or billing step required.",
+      "summary_i18n": {
+        "id": "Charon dan Neptune gratis; tanpa kartu kredit atau langkah billing."
+      },
+      "free_type": "permanent",
+      "limits": "30 requests/minute per API key; Charon and Neptune are free",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://chat.merkium.nl/api/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Only Charon and Neptune are free; Ceres and Proximus are paid. API keys are free from the console.",
+      "watch": {
+        "url": "https://www.merkium.nl/docs/pricing",
+        "contains": [
+          "30 requests per minute per API key"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.merkium.nl/docs/pricing",
+          "quote": "Charon and Neptune are free.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/merkium/"
+    },
+    {
+      "id": "mixlayer",
+      "name": "Mixlayer",
+      "category": "llm-api",
+      "url": "https://mixlayer.com/",
+      "summary": "Free model access without prepaid credit; paid models draw from account credit.",
+      "summary_i18n": {
+        "id": "Akses model gratis tanpa saldo prabayar; model berbayar memakai kredit akun."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free models need no prepaid credit",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Exact free-model list and rate limits are not published on the credits-and-limits page.",
+      "watch": {
+        "url": "https://docs.mixlayer.com/credits-and-limits",
+        "contains": [
+          "Free models do not require prepaid credit."
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.mixlayer.com/credits-and-limits",
+          "quote": "Free models do not require prepaid credit.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mixlayer/"
+    },
+    {
       "id": "modelscope",
       "name": "ModelScope API-Inference",
       "category": "llm-api",
@@ -1478,6 +2075,98 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:08.113Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nebius/"
+    },
+    {
+      "id": "nlp-cloud",
+      "name": "NLP Cloud",
+      "category": "llm-api",
+      "url": "https://nlpcloud.com/",
+      "summary": "New accounts get $15 in free credit on the pay-as-you-go plan.",
+      "summary_i18n": {
+        "id": "Akun baru dapat kredit gratis $15 di paket pay-as-you-go."
+      },
+      "free_type": "trial",
+      "limits": "$15 one-time credit",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time credit; no card requirement was not confirmed on the page.",
+      "watch": {
+        "url": "https://nlpcloud.com/pricing.html",
+        "contains": [
+          "$15 FREE credit"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://nlpcloud.com/pricing.html",
+          "quote": "$15 FREE credit",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/nlp-cloud/"
+    },
+    {
+      "id": "novai",
+      "name": "NovAI",
+      "category": "llm-api",
+      "url": "https://aiapi-pro.com/",
+      "summary": "Five Chinese models free through one OpenAI-compatible endpoint: 10 calls/day and 5 requests/minute.",
+      "summary_i18n": {
+        "id": "Lima model Tiongkok gratis via endpoint OpenAI-compatible: 10 panggilan/hari, 5/menit."
+      },
+      "free_type": "permanent",
+      "limits": "10 free-model calls/day; 5 requests/minute; no card, deposit or phone",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": false
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://aiapi-pro.com/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free models are Chinese models; paid models need credit. No phone number required.",
+      "watch": {
+        "url": "https://aiapi-pro.com/free",
+        "contains": [
+          "10 free-model calls a day, 5 requests per minute"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://aiapi-pro.com/free",
+          "quote": "10 free-model calls a day, 5 requests per minute",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/novai/"
     },
     {
       "id": "novita",
@@ -1688,6 +2377,98 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:08.361Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/openrouter-free/"
+    },
+    {
+      "id": "opentyphoon",
+      "name": "OpenTyphoon",
+      "category": "llm-api",
+      "url": "https://opentyphoon.ai/",
+      "summary": "Thai LLM API free to use as a research showcase, with usage data collected by the provider.",
+      "summary_i18n": {
+        "id": "API LLM Thailand gratis sebagai research showcase; data penggunaan dikumpulkan provider."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free while the API runs as a research showcase",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "data_use": "Yes, we are collecting usage data from the Typhoon API.",
+      "notes": "Provider says it collects usage data to improve the model and API. No published rate or token cap.",
+      "watch": {
+        "url": "https://docs.opentyphoon.ai/en/faq/",
+        "contains": [
+          "free to use"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.opentyphoon.ai/en/faq/",
+          "quote": "The Typhoon API is a research showcase and free to use.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://docs.opentyphoon.ai/en/faq/",
+          "quote": "Yes, we are collecting usage data from the Typhoon API.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opentyphoon/"
+    },
+    {
+      "id": "opper",
+      "name": "Opper",
+      "category": "llm-api",
+      "url": "https://opper.ai/",
+      "summary": "Free models in the Opper playground and API, with an API key and no credit card.",
+      "summary_i18n": {
+        "id": "Model gratis di playground dan API Opper; cukup API key, tanpa kartu kredit."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free models available in playground and API",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "OpenAI-compatible gateway; exact free-model list and rate limits are not published.",
+      "watch": {
+        "url": "https://opper.ai/pricing",
+        "contains": [
+          "free models work in the playground and the API"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://opper.ai/pricing",
+          "quote": "you get an API key straight away and the free models work in the playground and the API",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/opper/"
     },
     {
       "id": "orcarouter",
@@ -1903,6 +2684,148 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-text/"
     },
     {
+      "id": "regolo-ai",
+      "name": "Regolo.ai",
+      "category": "llm-api",
+      "url": "https://regolo.ai/",
+      "signup_url": "https://regolo.ai/signup",
+      "summary": "30-day free trial with 1M tokens/day, all core models and no credit card.",
+      "summary_i18n": {
+        "id": "Trial gratis 30 hari: 1 juta token/hari, semua model core, tanpa kartu kredit."
+      },
+      "free_type": "trial",
+      "limits": "30 days; 1M tokens/day; stricter rate limits; no card",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Trial only. After 30 days the account moves to pay-as-you-go unless a plan is chosen.",
+      "watch": {
+        "url": "https://regolo.ai/pricing/",
+        "contains": [
+          "1M tokens per day"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://regolo.ai/pricing/",
+          "quote": "1M tokens per day",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/regolo-ai/"
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "category": "llm-api",
+      "url": "https://requesty.ai/",
+      "summary": "Free models through one OpenAI-compatible gateway, with daily request limits per organization.",
+      "summary_i18n": {
+        "id": "Model gratis lewat gateway OpenAI-compatible, dengan batas permintaan harian per organisasi."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; daily request limit per organization; no token charges",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://router.requesty.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Free models are 'free for now'; pricing may change. Limits are per organization, not per key.",
+      "watch": {
+        "url": "https://docs.requesty.ai/features/free-models",
+        "contains": [
+          "no token charges"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.requesty.ai/features/free-models",
+          "quote": "Models available at no cost through the Requesty gateway, with daily request limits per organization",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/requesty/"
+    },
+    {
+      "id": "routeway",
+      "name": "Routeway",
+      "category": "llm-api",
+      "url": "https://routeway.ai/",
+      "summary": "Free models marked ':free' cost $0, with 20 requests/minute and 200 requests/day.",
+      "summary_i18n": {
+        "id": "Model ':free' gratis $0, dengan batas 20 permintaan/menit dan 200/hari."
+      },
+      "free_type": "permanent",
+      "limits": "20 requests/minute and 200 requests/day on ':free' models",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "api": {
+        "openai_compatible": true,
+        "base_url": "https://api.routeway.ai/v1",
+        "keyless": false,
+        "models_endpoint_public": false
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Only ':free' model IDs are free; paid models need a positive balance. Free models are for development and testing, not production.",
+      "watch": {
+        "url": "https://docs.routeway.ai/getting-started/faq",
+        "contains": [
+          "20 requests/minute and 200 requests/day"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://docs.routeway.ai/getting-started/faq",
+          "quote": "20 requests/minute and 200 requests/day",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/routeway/"
+    },
+    {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "category": "llm-api",
@@ -2000,6 +2923,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:08.725Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/scaleway-generative-apis/"
+    },
+    {
+      "id": "sensenova",
+      "name": "SenseNova",
+      "category": "llm-api",
+      "url": "https://www.sensenova.cn/",
+      "summary": "SenseNova's public beta is free, with 6.9 Flash and U1.6 Lite on the Free plan.",
+      "summary_i18n": {
+        "id": "Beta publik SenseNova gratis: 6.9 Flash dan U1.6 Lite di paket Free."
+      },
+      "free_type": "trial",
+      "limits": "Free plan: 6.9 Flash + U1.6 Lite; CNY 0 during public beta",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "notes": "Public beta is free; paid tiers are announced as coming. Beta access and quotas can change.",
+      "watch": {
+        "url": "https://www.sensenova.cn/token-plan",
+        "contains": [
+          "公测期完全免费开放"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.sensenova.cn/token-plan",
+          "quote": "公测期完全免费开放",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/sensenova/"
     },
     {
       "id": "siliconflow",
@@ -2354,6 +3320,55 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:10.097Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zhipu-bigmodel/"
+    },
+    {
+      "id": "zro-moonmath",
+      "name": "Zro MoonMath",
+      "category": "llm-api",
+      "url": "https://zro.moonmath.ai/",
+      "summary": "DeepSeek V4.1 Flash free every day with a resetting allowance; requests may be retained.",
+      "summary_i18n": {
+        "id": "DeepSeek V4.1 Flash gratis tiap hari dengan kuota yang direset; permintaan bisa disimpan."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; daily free allowance on DeepSeek V4.1 Flash, resets daily",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "caution",
+      "data_use": "Requests using the daily allowance may be retained.",
+      "notes": "Paid plans advertise zero request retention and no training; the free allowance may retain requests. Do not send sensitive data.",
+      "watch": {
+        "url": "https://zro.moonmath.ai/pricing",
+        "contains": [
+          "Free daily usage on DeepSeek V4.1 Flash"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://zro.moonmath.ai/pricing",
+          "quote": "Free daily usage on DeepSeek V4.1 Flash. Resets every day.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://zro.moonmath.ai/pricing",
+          "quote": "Requests using the daily allowance may be retained.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/zro-moonmath/"
     },
     {
       "id": "chatgpt",
@@ -4308,6 +5323,49 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/perchance/"
     },
     {
+      "id": "photoroom-api",
+      "name": "Photoroom API",
+      "category": "image",
+      "url": "https://www.photoroom.com/",
+      "summary": "1,000 free sandbox calls per month on the Image Editing API; output is watermarked.",
+      "summary_i18n": {
+        "id": "1.000 panggilan sandbox gratis/bulan di Image Editing API; hasil diberi watermark."
+      },
+      "free_type": "permanent",
+      "limits": "1,000 sandbox calls/month on Image Editing API; output watermarked",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Sandbox only: watermarked output for prototyping. Production calls are paid.",
+      "watch": {
+        "url": "https://www.photoroom.com/api/pricing",
+        "contains": [
+          "1,000 free images"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.photoroom.com/api/pricing",
+          "quote": "1,000 free images",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/photoroom-api/"
+    },
+    {
       "id": "pollinations-image",
       "name": "Pollinations (image)",
       "category": "image",
@@ -4345,6 +5403,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:05.763Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/pollinations-image/"
+    },
+    {
+      "id": "runware",
+      "name": "Runware",
+      "category": "image",
+      "url": "https://runware.ai/",
+      "summary": "New users with a business email get $2 in free credits to test the API.",
+      "summary_i18n": {
+        "id": "Pengguna baru dengan email bisnis dapat kredit gratis $2 untuk uji API."
+      },
+      "free_type": "trial",
+      "limits": "$2 one-time credits for business-email signup",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time trial credit. The signup must use a business email.",
+      "watch": {
+        "url": "https://runware.ai/pricing",
+        "contains": [
+          "$2 in free credits"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://runware.ai/pricing",
+          "quote": "$2 in free credits",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/runware/"
     },
     {
       "id": "z-image",
@@ -4956,6 +6057,92 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/marly-studio/"
     },
     {
+      "id": "assemblyai",
+      "name": "AssemblyAI",
+      "category": "audio",
+      "url": "https://www.assemblyai.com/",
+      "summary": "Speech-to-text and audio-intelligence API with a free trial, then pay-as-you-go.",
+      "summary_i18n": {
+        "id": "API speech-to-text dan audio intelligence dengan trial gratis, lalu bayar sesuai pakai."
+      },
+      "free_type": "trial",
+      "limits": "Not published; free trial then pay-as-you-go",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "The trial amount is not published. No commitment is required.",
+      "watch": {
+        "url": "https://www.assemblyai.com/pricing",
+        "contains": [
+          "Try our API for free"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.assemblyai.com/pricing",
+          "quote": "Try our API for free",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/assemblyai/"
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "category": "audio",
+      "url": "https://cartesia.ai/",
+      "summary": "Free plan includes 20K credits/month plus $1/month in prepaid agent credit.",
+      "summary_i18n": {
+        "id": "Paket gratis: 20 ribu kredit/bulan plus kredit agen prabayar $1/bulan."
+      },
+      "free_type": "credits",
+      "limits": "20K credits/month; $1 prepaid agent credit/month",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Credits renew monthly. Commercial use license starts on the Pro plan.",
+      "watch": {
+        "url": "https://cartesia.ai/pricing",
+        "contains": [
+          "20K credits / month"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://cartesia.ai/pricing",
+          "quote": "20K credits / month",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/cartesia/"
+    },
+    {
       "id": "chatterbox",
       "name": "Chatterbox TTS",
       "category": "audio",
@@ -4986,6 +6173,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.579Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/chatterbox/"
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "category": "audio",
+      "url": "https://deepgram.com/",
+      "summary": "New accounts get $200 in free credit with no card; the credit does not expire.",
+      "summary_i18n": {
+        "id": "Akun baru dapat kredit $200 tanpa kartu; kredit tidak kedaluwarsa."
+      },
+      "free_type": "trial",
+      "limits": "$200 one-time credit; no card; does not expire",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time trial credit, then pay-as-you-go. The credit does not expire.",
+      "watch": {
+        "url": "https://deepgram.com/pricing",
+        "contains": [
+          "Free $200 credit"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://deepgram.com/pricing",
+          "quote": "Free $200 credit",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/deepgram/"
     },
     {
       "id": "elevenlabs",
@@ -5087,6 +6317,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.698Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/fish-audio/"
+    },
+    {
+      "id": "gladia",
+      "name": "Gladia",
+      "category": "audio",
+      "url": "https://www.gladia.io/",
+      "summary": "New accounts start with EUR 50 in free transcription credits.",
+      "summary_i18n": {
+        "id": "Akun baru dapat kredit transkripsi gratis 50 euro."
+      },
+      "free_type": "trial",
+      "limits": "EUR 50 one-time credits",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time credits; exact expiry is not stated on the pricing page.",
+      "watch": {
+        "url": "https://www.gladia.io/pricing",
+        "contains": [
+          "50€ free"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.gladia.io/pricing",
+          "quote": "Start with 50€ free",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/gladia/"
     },
     {
       "id": "google-flow-music",
@@ -5214,6 +6487,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.817Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/qwen3-tts/"
+    },
+    {
+      "id": "speechmatics",
+      "name": "Speechmatics",
+      "category": "audio",
+      "url": "https://www.speechmatics.com/",
+      "summary": "Sign-up includes $100 in speech-to-text credits; bonus credits last 12 months.",
+      "summary_i18n": {
+        "id": "Pendaftaran dapat kredit $100 untuk speech-to-text; kredit bonus berlaku 12 bulan."
+      },
+      "free_type": "trial",
+      "limits": "$100 in credits; sign-up bonus credits last 12 months",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time sign-up credits, not a recurring free tier. Credit-pack and annual credits also last 12 months.",
+      "watch": {
+        "url": "https://www.speechmatics.com/pricing",
+        "contains": [
+          "$100 in credits"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.speechmatics.com/pricing",
+          "quote": "$100 in credits",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/speechmatics/"
     },
     {
       "id": "suno",
@@ -5403,6 +6719,49 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/jina-embeddings/"
     },
     {
+      "id": "mixedbread",
+      "name": "Mixedbread",
+      "category": "embeddings-rag",
+      "url": "https://www.mixedbread.com/",
+      "summary": "Starter plan includes $5 in one-time credits, three stores and no card requirement.",
+      "summary_i18n": {
+        "id": "Paket Starter: kredit $5 sekali, tiga store, tanpa kartu."
+      },
+      "free_type": "trial",
+      "limits": "$5 one-time credits; 100 queries/min; 6,000 uploads/min; 3 stores; 3 users",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time credit, not recurring. Rate limits are 100 queries/min and 6,000 uploads/min.",
+      "watch": {
+        "url": "https://www.mixedbread.com/pricing",
+        "contains": [
+          "$5 in one-time credits"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.mixedbread.com/pricing",
+          "quote": "$5 in one-time credits",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/mixedbread/"
+    },
+    {
       "id": "mongodb-atlas",
       "name": "MongoDB Atlas Vector Search",
       "category": "embeddings-rag",
@@ -5549,6 +6908,54 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:04.600Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/supabase-pgvector/"
+    },
+    {
+      "id": "upstash-vector",
+      "name": "Upstash Vector",
+      "category": "embeddings-rag",
+      "url": "https://upstash.com/vector",
+      "summary": "Free vector database with 10K daily query/update commands and one database.",
+      "summary_i18n": {
+        "id": "Vector database gratis: 10 ribu query/update harian dan satu database."
+      },
+      "free_type": "permanent",
+      "limits": "10K query/update per day; 1 free DB",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free DB also caps at 200M vectors x dimensions, 1,536 dims, 100 namespaces and 1GB storage.",
+      "watch": {
+        "url": "https://upstash.com/pricing/vector",
+        "contains": [
+          "Daily Query/Update Limit 10K"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://upstash.com/pricing/vector",
+          "quote": "Daily Query/Update Limit 10K",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://upstash.com/pricing/vector",
+          "quote": "1 Free DB",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/upstash-vector/"
     },
     {
       "id": "voyage-ai",
@@ -6411,6 +7818,92 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/activepieces/"
     },
     {
+      "id": "apify",
+      "name": "Apify",
+      "category": "agents",
+      "url": "https://apify.com/",
+      "summary": "Free plan includes $5 of usage each month with no credit card required.",
+      "summary_i18n": {
+        "id": "Paket gratis: pemakaian $5/bulan tanpa kartu kredit."
+      },
+      "free_type": "credits",
+      "limits": "$5 usage/month, renews monthly",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Monthly usage credit covers compute and storage on the Apify platform.",
+      "watch": {
+        "url": "https://apify.com/pricing",
+        "contains": [
+          "$5 free usage, renews monthly"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://apify.com/pricing",
+          "quote": "$5 free usage, renews monthly",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/apify/"
+    },
+    {
+      "id": "brave-search-api",
+      "name": "Brave Search API",
+      "category": "agents",
+      "url": "https://brave.com/search/api/",
+      "summary": "Up to $20 in free search-API calls every month, on prepaid credits with no subscription.",
+      "summary_i18n": {
+        "id": "Hingga $20 panggilan API pencarian gratis/bulan, dengan kredit prabayar tanpa langganan."
+      },
+      "free_type": "credits",
+      "limits": "Up to $20 in free calls/month; prepaid credits, no subscription",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free calls are credited monthly. Paid usage is prepaid; exact per-query rates vary by endpoint.",
+      "watch": {
+        "url": "https://brave.com/search/api/",
+        "contains": [
+          "Up to $20 in free calls every month"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://brave.com/search/api/",
+          "quote": "Up to $20 in free calls every month",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/brave-search-api/"
+    },
+    {
       "id": "browser-use",
       "name": "Browser Use",
       "category": "agents",
@@ -6440,6 +7933,55 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.573Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/browser-use/"
+    },
+    {
+      "id": "browserbase",
+      "name": "Browserbase",
+      "category": "agents",
+      "url": "https://www.browserbase.com/",
+      "signup_url": "https://www.browserbase.com/sign-up",
+      "summary": "Free plan includes three concurrent browsers, one browser hour and 1,000 search plus 1,000 fetch calls.",
+      "summary_i18n": {
+        "id": "Paket gratis: tiga browser bersamaan, satu jam browser, dan 1.000 panggilan search/fetch."
+      },
+      "free_type": "permanent",
+      "limits": "3 concurrent browsers; 1 browser hour; 3 agent runs; 1,000 search + 1,000 fetch calls; 15 min/session",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free plan also includes $5 in model tokens and regular browser sizes. Sessions cap at 15 minutes.",
+      "watch": {
+        "url": "https://www.browserbase.com/pricing",
+        "contains": [
+          "1browser hour"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.browserbase.com/pricing",
+          "quote": "3concurrent browsers",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://www.browserbase.com/pricing",
+          "quote": "1browser hour",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/browserbase/"
     },
     {
       "id": "crewai",
@@ -6510,6 +8052,97 @@
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/dify/"
     },
     {
+      "id": "exa",
+      "name": "Exa",
+      "category": "agents",
+      "url": "https://exa.ai/",
+      "summary": "Free Starter plan gives $10 in credits each month plus a one-time $10 bonus.",
+      "summary_i18n": {
+        "id": "Paket Starter gratis: kredit $10/bulan plus bonus $10 sekali."
+      },
+      "free_type": "credits",
+      "limits": "$10 credits/month plus $10 bonus; 10 QPS; 100 results/search; 50 agent concurrency",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "No payment method required. The $10 monthly credit is about 2,500 Lite searches.",
+      "watch": {
+        "url": "https://exa.ai/pricing",
+        "contains": [
+          "$10 credits a month plus a $10 bonus"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://exa.ai/pricing",
+          "quote": "$10 credits a month plus a $10 bonus",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/exa/"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "category": "agents",
+      "url": "https://www.firecrawl.dev/",
+      "summary": "Free plan scrapes 1,000 pages or runs 500 searches per month with two concurrent requests.",
+      "summary_i18n": {
+        "id": "Paket gratis: 1.000 halaman atau 500 pencarian/bulan, dua permintaan bersamaan."
+      },
+      "free_type": "permanent",
+      "limits": "500 searches or 1,000 pages/month; 2 concurrent requests; low rate limits",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free plan renews monthly. Two concurrent requests is the free concurrency cap.",
+      "watch": {
+        "url": "https://www.firecrawl.dev/pricing",
+        "contains": [
+          "2 concurrent requests"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.firecrawl.dev/pricing",
+          "quote": "No cost, no card, no hassle.",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://www.firecrawl.dev/pricing",
+          "quote": "500searches or1,000pages scraped",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/firecrawl/"
+    },
+    {
       "id": "langflow",
       "name": "Langflow",
       "category": "agents",
@@ -6539,6 +8172,49 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.577Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/langflow/"
+    },
+    {
+      "id": "linkup",
+      "name": "Linkup",
+      "category": "agents",
+      "url": "https://www.linkup.so/",
+      "summary": "4,000 free search queries for new users.",
+      "summary_i18n": {
+        "id": "4.000 kueri pencarian gratis untuk pengguna baru."
+      },
+      "free_type": "trial",
+      "limits": "4,000 free queries",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "One-time query allowance; renewal is not confirmed.",
+      "watch": {
+        "url": "https://www.linkup.so/pricing",
+        "contains": [
+          "Run 4,000 queries for free."
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://www.linkup.so/pricing",
+          "quote": "Run 4,000 queries for free.",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/linkup/"
     },
     {
       "id": "n8n",
@@ -6576,6 +8252,140 @@
       "display_status": "active",
       "bot_checked_at": "2026-12-18T06:33:01.578Z",
       "page_url": "https://yanstd888.github.io/awesome-free-ai/s/n8n/"
+    },
+    {
+      "id": "ocr-space",
+      "name": "OCR.Space",
+      "category": "agents",
+      "url": "https://ocr.space/",
+      "summary": "Free OCR API key with 500 requests per day per IP address.",
+      "summary_i18n": {
+        "id": "API OCR gratis: 500 permintaan/hari per alamat IP."
+      },
+      "free_type": "permanent",
+      "limits": "500 requests/day per IP; 1 MB file; 3 PDF pages",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Free tier uses shared servers. The API key is free; file and PDF-page caps are from the plan table.",
+      "watch": {
+        "url": "https://ocr.space/ocrapi",
+        "contains": [
+          "500 requests per day per IP address"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://ocr.space/ocrapi",
+          "quote": "Get your free API key",
+          "checked": "2026-12-18"
+        },
+        {
+          "url": "https://ocr.space/ocrapi",
+          "quote": "500 requests per day per IP address",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/ocr-space/"
+    },
+    {
+      "id": "parallel-ai",
+      "name": "Parallel AI",
+      "category": "agents",
+      "url": "https://parallel.ai/",
+      "summary": "Free web search through Parallel's MCP server, with no account needed.",
+      "summary_i18n": {
+        "id": "Pencarian web gratis lewat server MCP Parallel, tanpa akun."
+      },
+      "free_type": "permanent",
+      "limits": "Not published; free MCP web search without an account",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": false,
+        "credit_card": null,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "The Build plan is $5/month with a card; free MCP web search is separate.",
+      "watch": {
+        "url": "https://parallel.ai/pricing",
+        "contains": [
+          "Free web search in your own AI tools"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://parallel.ai/pricing",
+          "quote": "Free web search in your own AI tools",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/parallel-ai/"
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "category": "agents",
+      "url": "https://tavily.com/",
+      "summary": "Free Researcher plan includes 1,000 API credits per month with no credit card.",
+      "summary_i18n": {
+        "id": "Paket Researcher gratis: 1.000 kredit API/bulan tanpa kartu kredit."
+      },
+      "free_type": "credits",
+      "limits": "1,000 API credits/month; no card",
+      "access": [
+        "api"
+      ],
+      "requires": {
+        "account": true,
+        "credit_card": false,
+        "phone": null
+      },
+      "affiliation": "none",
+      "tos": "ok",
+      "notes": "Credits renew monthly on the free plan. A 100k-credit startup offer is separate.",
+      "watch": {
+        "url": "https://tavily.com/pricing",
+        "contains": [
+          "1,000 API credits / month"
+        ]
+      },
+      "status": "active",
+      "status_since": "2026-12-18",
+      "last_verified": "2026-12-18",
+      "added": "2026-12-18",
+      "evidence": [
+        {
+          "url": "https://tavily.com/pricing",
+          "quote": "1,000 API credits / month",
+          "checked": "2026-12-18"
+        }
+      ],
+      "display_status": "active",
+      "bot_checked_at": null,
+      "page_url": "https://yanstd888.github.io/awesome-free-ai/s/tavily/"
     },
     {
       "id": "orkas",
